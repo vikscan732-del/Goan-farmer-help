@@ -1,54 +1,54 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "forecast": [
     {
-      "date": "2026-12-04",
-      "max": 33.7,
-      "min": 26.4,
+      "date": "2026-12-05",
+      "max": 34.8,
+      "min": 24.8,
       "weather": "Cloudy",
       "weather_code": 3
     },
     {
-      "date": "2026-12-05",
-      "max": 34.8,
-      "min": 23.9,
-      "weather": "Clear Sky",
-      "weather_code": 0
-    },
-    {
       "date": "2026-12-06",
-      "max": 33.7,
-      "min": 22.8,
+      "max": 33.6,
+      "min": 22.9,
       "weather": "Cloudy",
       "weather_code": 3
     },
     {
       "date": "2026-12-07",
-      "max": 34.3,
+      "max": 34.6,
       "min": 22.7,
       "weather": "Mainly Clear",
       "weather_code": 1
     },
     {
       "date": "2026-12-08",
-      "max": 34.1,
+      "max": 33.7,
       "min": 21.6,
-      "weather": "Cloudy",
-      "weather_code": 3
+      "weather": "Mainly Clear",
+      "weather_code": 1
     },
     {
       "date": "2026-12-09",
-      "max": 34.3,
-      "min": 22.2,
+      "max": 34.7,
+      "min": 21.9,
+      "weather": "Clear Sky",
+      "weather_code": 0
+    },
+    {
+      "date": "2026-12-10",
+      "max": 34.9,
+      "min": 22.1,
       "weather": "Partly Cloudy",
       "weather_code": 2
     },
     {
-      "date": "2026-12-10",
-      "max": 34.8,
-      "min": 22.1,
-      "weather": "Mainly Clear",
-      "weather_code": 1
+      "date": "2026-12-11",
+      "max": 34.5,
+      "min": 21.4,
+      "weather": "Cloudy",
+      "weather_code": 3
     }
   ]
 }
