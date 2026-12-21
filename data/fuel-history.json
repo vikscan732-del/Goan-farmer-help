@@ -2034,5 +2034,21 @@
     "cng": {
       "Panjim": 99.99
     }
+  },
+  {
+    "updated": "2026-12-21",
+    "petrol": {
+      "Panjim": 103.92,
+      "Margao": 103.93
+    },
+    "diesel": {
+      "Panjim": 95.81
+    },
+    "autogas": {
+      "Panjim": 46.69
+    },
+    "cng": {
+      "Panjim": 99.99
+    }
   }
 ]
